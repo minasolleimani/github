@@ -1,0 +1,515 @@
+:root {
+    --red-color:#BF092F;
+    --border-color: #CBCBCB;
+    --gray-bgcolor: #EEEEEE;
+}
+@font-face {
+    font-family: 'Nahid';
+    src: url(/fonts/Nahid.woff) format('woff');
+}
+body{
+    font-family: 'Nahid';
+}
+.site{
+font-family: 'Nahid';
+}
+
+.header{
+top: 10px;
+right: 0;
+left: 0;
+height: 70px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 20px;
+background-color: #fff;
+z-index: 1000;
+}
+
+.header__right{
+display: flex;
+gap: 20px;
+align-items: center;
+}
+
+.header__right-img{
+   width: 30px;
+   height: 30px; 
+   border-radius: 15px;
+}
+
+.header__right-txt{
+color: var(--red-color);
+font-weight: bold;
+}
+
+.header__search{
+
+
+
+}
+
+.header__search-box{
+
+    width: 600px;
+
+    height: 50px;
+
+    background-color: var(--gray-bgcolor);
+
+    border-radius: 20px;
+
+    padding-right: 15px;
+
+}
+
+.header__left {
+  display: flex;
+  align-items: center;       
+  gap: 10px;                
+}
+.header__left-signup{
+    border: 2px solid var(--border-color);
+    padding: 5px 5px;
+}
+.header__left-icon1,
+.header__left-icon2,
+.header__left-signup-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: block;            /* برای اطمینان از کنار هم بودن */
+}
+
+.header__left-box {
+  display: flex;
+  align-items: center;
+}
+
+.header__left-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;                  /* فاصله بین آیکون و متن */
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header__left-signup-icon {
+  width: 25px;
+  height: 25px;
+  display: block;
+}
+
+
+
+/* دسته بندی کالاها */
+
+
+.maincategory {
+    overflow: visible;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 10px;
+    border-bottom: 2px solid #CBCBCB;
+    padding-bottom: 10px;
+}
+
+.product-category ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.product-category > ul > li {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown a {
+    text-decoration: none;
+    padding: 10px 15px;
+    color: black;
+}
+
+.product-category a:hover {
+    color: var(--red-color);
+}
+
+.submenu {
+    display: none; 
+    position: absolute;
+    top: 100%;
+    background-color: #fff;
+    border: 2px solid var(--border-color);
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+
+.submenu > ul {
+    display: block;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.submenu li.has-submenu {
+   width: 150px;
+}
+
+
+.submenu-content {
+    display: none; /* ابتدا مخفی */
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #fff;
+    border: 2px solid var(--border-color);
+    min-width: 200px;
+    padding: 10px 0;
+    z-index: 2000;
+}
+
+/* نمایش Mega Menu اصلی وقتی موس روی والد */
+.dropdown:hover .submenu {
+    display: block;
+
+}
+
+/* نمایش زیرمنو دوم وقتی موس روی آیتم والد */
+.has-submenu:hover .submenu-content {
+    display: block;
+}
+
+
+.submenu li a,
+.submenu-content li a {
+    display: block;
+    padding: 8px 12px;
+    color: black;
+}
+
+.submenu li a:hover,
+.submenu-content li a:hover {
+    background-color: #f2f2f2;
+    color: var(--red-color);
+}
+
+/* بخش دومcategory */
+
+.subcategory{
+display: flex;
+align-items: center;
+gap: 10px;
+justify-content: center;
+
+}
+.subcategory1{
+
+}
+.subcategory-icon{
+    width: 20px;
+    height: 20px;
+}
+.subcategory-title{
+text-decoration: none;
+color: #57564F;
+}
+
+/* بخش انتخاب کردن شهر */
+
+.categorycity{
+display: flex;
+align-items: center;
+margin-right: auto;
+float: none;
+background-color: #fff4e5;
+color: #FF8040;
+border-radius: 30px;
+padding: 7px 7px;
+}
+.categorycity-icon{
+    width: 20px;
+    height: 20px;
+}
+.categorycity-txt{
+text-decoration: none;
+}
+
+/* ؟بخش عکس ها */
+.mainsideimg {
+  position: relative;
+  max-width: 1500px;
+  margin: auto;
+  overflow: hidden;
+  padding-top: 30px;
+}
+
+.slide-no .sideimg {
+  display: none; /* همه عکس‌ها اول مخفی */
+}
+
+.sideimage {
+  width: 100%;
+  height: auto;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  user-select: none;
+  transform: translateY(-50%);
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+.dot {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  background: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 4px;
+}
+
+.active-dot {
+  background: #333;
+}
+
+
+/* قسمت فرعی */
+.subsection{
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+padding-right: 50px;
+padding-left: 50px;
+text-align: center;
+padding-top: 50px;
+}
+.subsection-main{
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+cursor: pointer;
+}
+.subsection-img{
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.subsection-title{
+font-size: 14px;
+color: black;
+text-decoration: none;
+}
+
+
+/* فروش موبایل */
+.sellingphone{
+    padding-top: 30px;
+}
+.sellphone {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background-color: var(--red-color);
+    color: white;
+    box-sizing: border-box;
+}
+
+.sellphone__right,
+.sellphone__left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sellphone__icon1,
+.sellphone__icon2 {
+    width: 40px;
+    height: 40px;
+}
+
+sellphone__txt {
+    font-size: 18px;
+}
+
+.sellphone__link {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+}
+
+/* ================== SITE PRODUCT ================== */
+.sellphone-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+
+.sellphone-main1 {
+    width: 400px;
+    height: 600px;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sellphone__img-main {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.sellphone__info {
+    padding-top: 60px;
+}
+
+.sellphone__info-title {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.sellphone__info-discount {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 100px;
+}
+
+.sellphone__info-discount-main {
+    background-color: var(--red-color);
+    width: 40px;
+    height: 35px;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sellphone__info-mainprice {
+    color: var(--gray-color);
+}
+
+.sellphone__info-price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* shop by category */
+hr {
+    border: none;
+    height: 2px;
+    background-color: var(--gray-bgcolor);
+    margin: 20px 0;
+}
+.ShopByCategory{
+padding-top: 50px;
+padding-right: 50px;
+padding-left: 50px;
+}
+
+.ShopByCategory-Title{
+
+}
+.ShopByCategory-TitleTxt{
+text-align: center;
+}
+
+.ShopByCategory-Top , 
+.ShopByCategory-bottom{
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+justify-content: space-between;
+padding: 10px 0;
+}
+.ShopByCategory-Product{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+}
+.ShopByCategory-ProductImg{
+   width: 110px;
+   height: 110px; 
+}
+.ShopByCategory-ProductTitle{
+    text-decoration: none;
+    color: black;
+}
+
+/* img advertise */
+.advertise{
+    display: flex;
+    
+    gap: 10px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+.advertise-img-right ,
+.advertise-img-left {
+flex: 1;
+}
+.advertise img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+    
+}
+
+/* most popular brands */
+.MostPopularBrands{
+padding-right: 50px;
+padding-left: 50px;
+padding-top: 50px;
+}
+.MostPopularBrands-Title{
+    text-align: center;
+    width: 100%;
+    margin-bottom: 25px;
+}
+.brands-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 15px;
+}
+.brandImg{
+    display: flex;
+    align-items: center;
+}
+.brandImg img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}

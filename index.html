@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/app.css">
+</head>
+<body>
+    <div class="site">
+<div class="header">
+
+<div class="header__right">
+    <img src="/img/250x250.jpg" alt="" class="header__right-img">
+    <h1 class="header__right-txt">دیجی کالا</h1>
+    <div class="header__search">
+        <input class="header__search-box" type="search" placeholder="جستجو کنید">
+    </div>
+</div>
+
+
+<div class="header__left">
+    <div class="header__left-icon1">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0M3.124 7.5A8.969 8.969 0 0 1 5.292 3m13.416 0a8.969 8.969 0 0 1 2.168 4.5" />
+</svg>
+    </div>
+    <div class="header__left-signup">
+        <a>ورود | ثبت نام</a>
+    </div>
+    <div class="header__left-icon2">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+</svg>
+    </div>
+</div>
+</div>
+<!-- دسته بندی کالاها -->
+    <div class="maincategory">
+  <nav class="product-category">
+    <ul>
+      <li class="dropdown">
+        <a href="#">دسته‌بندی کالاها</a>
+
+        <!-- Mega Menu اصلی -->
+        <div class="submenu"> 
+          <ul>
+            <li class="has-submenu">
+              <a href="#">موبایل</a>
+              <ul class="submenu-content">
+                <li><a href="#">گوشی های اپل</a></li>
+                <li><a href="#">گوشی های سامسونگ</a></li>
+                <li><a href="#">گوشی های شیائومی</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">لپ‌تاپ</a>
+              <ul class="submenu-content">
+                <li><a href="#">لپ‌تاپ ایسوس</a></li>
+                <li><a href="#">لپ‌تاپ لنوو</a></li>
+                <li><a href="#">لپ‌تاپ اچ پی</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">کالای دیجیتال</a>
+              <ul class="submenu-content">
+                <li><a href="#">کنسول بازی</a></li>
+                <li><a href="#">وسایل گیمینگ</a></li>
+                <li><a href="#">هدفون و هدست</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">خانه و اشپزخانه</a>
+              <ul class="submenu-content">
+                <li><a href="#">ظروف پخت و پز</a></li>
+                <li><a href="#">مبل</a></li>
+                <li><a href="#">ابزار اشپزی</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">وسایل برقی</a>
+              <ul class="submenu-content">
+                <li><a href="#">ماشین لباسشویی</a></li>
+                <li><a href="#">یخچال فریزر</a></li>
+                <li><a href="#">تلویزیون</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">ارایشی و بهداشتی</a>
+              <ul class="submenu-content">
+                <li><a href="#">لوازم ارایشی</a></li>
+                <li><a href="#">مراقبت پوست</a></li>
+                <li><a href="#">لوازم بهداشتی</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">خودرو و موتور</a>
+              <ul class="submenu-content">
+                <li><a href="#">لوازم مصرفی</a></li>
+                <li><a href="#">لوازم یدکی</a></li>
+                <li><a href="#">سیستم</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <a href="#">طلا</a>
+              <ul class="submenu-content">
+                <li><a href="#">سکه طلا</a></li>
+                <li><a href="#">طلای اب شده</a></li>
+                <li><a href="#">طلای کم اجرت</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+<div class="subcategory">
+
+<div class="subcategory1">
+  <svg class="subcategory-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m8.99 14.993 6-6m6 3.001c0 1.268-.63 2.39-1.593 3.069a3.746 3.746 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043 3.745 3.745 0 0 1-3.068 1.593c-1.268 0-2.39-.63-3.068-1.593a3.745 3.745 0 0 1-3.296-1.043 3.746 3.746 0 0 1-1.043-3.297 3.746 3.746 0 0 1-1.593-3.068c0-1.268.63-2.39 1.593-3.068a3.746 3.746 0 0 1 1.043-3.297 3.745 3.745 0 0 1 3.296-1.042 3.745 3.745 0 0 1 3.068-1.594c1.268 0 2.39.63 3.068 1.593a3.745 3.745 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.297 3.746 3.746 0 0 1 1.593 3.068ZM9.74 9.743h.008v.007H9.74v-.007Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm4.125 4.5h.008v.008h-.008v-.008Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+</svg>
+  <a class="subcategory-title" href="">شگفت انگیزها</a>
+</div>
+
+<div class="subcategory2">
+  <svg class="subcategory-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+</svg>
+  <a class="subcategory-title" href="">سوپرمارکت</a>
+</div>
+
+<div class="subcategory3">
+  <svg class="subcategory-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941" />
+</svg>
+  <a class="subcategory-title" href="">طلای دیجیتال</a>
+</div>
+
+<div class="subcategory4">
+  <svg class="subcategory-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.047 8.287 8.287 0 0 0 9 9.601a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z" />
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 0 0 .495-7.468 5.99 5.99 0 0 0-1.925 3.547 5.975 5.975 0 0 1-2.133-1.001A3.75 3.75 0 0 0 12 18Z" />
+</svg>
+  <a class="subcategory-title" href="">طلای دیجیتال</a>
+</div>
+
+<div class="subcategory5">
+  <a class="subcategory-title" href="">سوالی دارید؟</a>
+</div>
+
+<div class="subcategory6">
+  <a class="subcategory-title" href="">در دیجیکالا بفروشید</a>
+</div>
+</div>
+
+<div class="categorycity">
+  <svg class="categorycity-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+</svg>
+  <a class="categorycity-txt">شهر خود را انتخاب کنید</a>
+</div>
+</div>
+
+<!-- <!-- اسلایدرها -->
+
+<div class="mainsideimg">
+<div class="slide-no">
+  <div class="sideimg">
+    <img class="sideimage" src="/img/bf46ffaced54757c123f941083c1ed1471a9f834_1765194312.webp" alt="">
+  </div>
+
+  <div class="sideimg">
+    <img class="sideimage" src="/img/34d5b20064a36486664e0bf4e2d74b784eec3532_1765180540.webp" alt="">
+  </div>
+
+  <div class="sideimg">
+    <img class="sideimage" src="/img/d4e44dc30a2b82da47db7dec0221306598faba20_1764755139.webp" alt="">
+  </div>
+
+  <div class="sideimg">
+    <img class="sideimage" src="/img/651b3140d3671781f60bd20b411f8fbe31da694e_1765045593.webp" alt="">
+  </div>
+
+  <div class="sideimg">
+    <img class="sideimage" src="/img/49a1f0561ad974792648d9bc5e0c41c42274e800_1765181244.webp" alt="">
+  </div>
+</div>
+  
+
+  <a class="prev" onclick="changeslide(-1)">&#10094</a>
+  <a class="next" onclick="changeslide(1)">&#10095</a>
+</div>
+<br>
+<div style="text-align: center;">
+  <span class="dot" onclick="currentSlide(1)"></span>
+  <span class="dot" onclick="currentSlide(2)"></span>
+  <span class="dot" onclick="currentSlide(3)"></span>
+  <span class="dot" onclick="currentSlide(4)"></span>
+  <span class="dot" onclick="currentSlide(5)"></span>
+</div>
+
+<!-- قسمت فرعی -->
+
+<div class="subsection">
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/40beb2f7258bf47afa1e48008959e76cc70c77fb_1764664513 (1).png" alt="">
+    <a class="subsection-title">سوپرمارکت</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/801e57b6509b98b93164f4927dbf59191f0464de_1764666155.png" alt="">
+    <a class="subsection-title">طلای دیجیتال</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/6816048dc3807bf57e2de0b24ed181e84e2068df_1765006796.jpg" alt="">
+    <a class="subsection-title">روز مادر</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/37d42e46f7d5b847cf493d1706a9529af48a256c_1765366107.png" alt="">
+    <a class="subsection-title">برقی ولی اصل</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/fd692c26cb058898affefef35c3d5e45673c4e0f_1764664447.png" alt="">
+    <a class="subsection-title">دریافت اعتبار</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/74a5ac2c42df40e2b9e9a1f7ef2fbb87a8f13cad_1765275958.png" alt="">
+    <a class="subsection-title">اشتراک پلاس</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/e4cbd0332b9ff4ca0a9b38a1a101394fb6c2a269_1764666231.png" alt="">
+    <a class="subsection-title">خرید با وام بانکی</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/3b78c0da204cdf1e3f9456bc88a6f9fab207c3cb_1738825186.jpg" alt="">
+    <a class="subsection-title">تخفیف انگشتر طلا</a>
+  </div>
+
+  <div class="subsection-main">
+    <img class="subsection-img" src="/img/3e62b2b704747a5b795f2b750b6af65be0eb66b0_1764666281.png" alt="">
+    <a class="subsection-title">بومی محلی </a>
+  </div>
+</div>
+
+<!-- فروش موبایل -->
+
+<div class="sellingphone">
+  <div class="sellphone">
+    
+        <div class="sellphone__right">
+        
+<svg class="sellphone__icon1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0M3.124 7.5A8.969 8.969 0 0 1 5.292 3m13.416 0a8.969 8.969 0 0 1 2.168 4.5" />
+</svg>
+<h1 class="sellphone__txt">شگفت انگیز</h1>
+        </div>
+    
+
+    <div class="sellphone__left">
+        <a class="sellphone__link" href="">همه</a>
+<svg class="sellphone__icon2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15m-3 0-3-3m0 0 3-3m-3 3H15" />
+</svg>
+    </div>
+</div>
+
+
+<div class="sellphone-main">
+
+
+
+<div class="sellphone-main1">
+<div class="sellphone__img">
+    <img class="sellphone__img-main" src="/img/Realme-12-1.jpg" alt="phone">
+</div>
+<div class="sellphone__info">
+<div class="sellphone__info-title">گوشی موبایل ریلمی مدل 12plus</div>
+<div class="sellphone__info-discount">
+<p class="sellphone__info-discount-main" >۴٪</p>
+<del class="sellphone__info-mainprice">۲۷،۹۹۹،۰۰۰</del>
+</div>
+<div class="sellphone__info-price">
+    <p>۲۵،۹۹۹،۰۰۰  تومان</p>
+</div>
+</div>
+</div>
+
+
+<div class="sellphone-main1">
+<div class="sellphone__img">
+    <img class="sellphone__img-main" src="/img/iPhone_16_Pro_Max_Desert_Titanium_PDP_Image_Position_1a_Desert_Titanium_Colour__MY-EN.png" alt="phone">
+</div>
+<div class="sellphone__info">
+<div class="sellphone__info-title">گوشی موبایل ایفون مدل 16promax</div>
+<div class="sellphone__info-discount">
+<p class="sellphone__info-discount-main" >۴٪</p>
+<del class="sellphone__info-mainprice">۱۸۷،۵۰۰،۰۰۰</del>
+</div>
+<div class="sellphone__info-price">
+    <p>۱۸۰،۰۰۰،۰۰۰  تومان</p>
+</div>
+</div>
+</div>
+
+
+
+<div class="sellphone-main1">
+<div class="sellphone__img">
+    <img class="sellphone__img-main" src="/img/66f58f294469dc406340f6ae.webp" alt="phone">
+</div>
+<div class="sellphone__info">
+<div class="sellphone__info-title">گوشی موبایل سامسونگ مدل S24Fe</div>
+<div class="sellphone__info-discount">
+<p class="sellphone__info-discount-main" >۲٪</p>
+<del class="sellphone__info-mainprice">۶۳،۷۰۰،۰۰۰</del>
+</div>
+<div class="sellphone__info-price">
+    <p>۶۲،۵۰۰،۰۰۰  تومان</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<hr>
+<!-- Shop By Category -->
+<div class="ShopByCategory">
+
+
+<div class="ShopByCategory-Title">
+  <h2 class="ShopByCategory-TitleTxt">خرید بر اساس دسته بندی</h2>
+</div>
+
+
+  <div class="ShopByCategory-Top">
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/09a98a13c782e12a245930b4515d243b17734a33_1740299441.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">موبایل</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/7cf1fed6dac6bdfd1b888db6bf8f443ea680244b_1748692252.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">لپ‌تاپ</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/151ec29bae111afd3b6a0e71cec5c4c26f1c3014_1740299456.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">کالای دیجیتال</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/8a042388b93c5116604f35092a1fb35f8f0756be_1740299467.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">خانه و اشپزخانه</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/d825f64f509cd5067a9022528c465e8ca705f60d_1740299511.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">لوازم خانگی برقی</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/b196bbdea97f57bfac02dc1666d7401b16ee4bcb_1740299482.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">ارایشی بهداشتی</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/b3d4eaefebe67ab8d849296ea2e7e113cde8094c_1740299538.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">مد و پوشاک</a>
+</div>
+  </div>
+<div class="ShopByCategory-bottom">
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/78135af4274ad7b7fcdaec7e5912689e5f5db96a_1740299548.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">طلا و نقره</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/deb3f514c62761797eb6a49e1559268b8bce3219_1740299561.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">تجهیزات پزشکی و سلامت</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/0cdf9c404e509371c3177a334be948a7e500419c_1740299574.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">کتاب و هنر</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/4d4582205d0d5045c2bd94c5e910bbb49ae4fd4e_1740299590.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">ورزش و سفر</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/f35b3eba7de8bf2432fff4f53abfa8cbaa6e71d6_1740299603.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">کارت هدیه و گیفت کارت</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/7adb0cc6edc18a6d04b9ba3bdd424b1bcce47848_1740299618.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">سوپرمارکت انلاین</a>
+</div>
+
+<div class="ShopByCategory-Product">
+  <img class="ShopByCategory-ProductImg" src="/img/6f5284dccdb280616bbfe58533ecc483de4639af_1740299648.jpg" alt="">
+  <a href="" class="ShopByCategory-ProductTitle">اسباب بازی</a>
+</div>
+</div>
+</div>
+<hr>
+
+<div class="advertise">
+
+  <div class="advertise-img-right">
+    <a href="" class="advertise-right">
+    <img src="/img/768c5db0e92922f3055a1738e5433e92a2fec3dc_1764660740.webp" alt="">
+  </a>
+  </div>
+
+  <div class="advertise-img-left">
+    <a href="" class="advertise-left">
+    <img src="/img/b536cc856ecb732100113930bd53c799eadc9cbe_1764781349.webp" alt="">
+  </a>
+  </div>
+</div>
+
+<!-- Most PoPular Brands -->
+
+<div class="MostPopularBrands">
+<div class="MostPopularBrands-Title">
+  <h4>محبوب ترین برند ها</h4>
+</div>
+
+<div class="brands-row">
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/2c36ceb629598fa31b9b321fcd4e47773bd93ef7_1649498016.png" alt="">
+  </a>
+</div>
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/7d615272ba7fc5dd708195ae858e2971de86a06f_1649498033.png" alt="">
+  </a>
+</div>
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/9f5727fd7c13dc4b10c879a1865d77bc1fb333ce_1705308969.jpg" alt="">
+  </a>
+</div>
+
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/d23e8875d5f7a9735e433f1fd86a1513902efc8b_1604470597.jpg" alt="">
+  </a>
+</div>
+
+
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/3960.jpg" alt="">
+  </a>
+</div>
+
+
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/2994.png" alt="">
+  </a>
+</div>
+
+
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/dc6899b09e8efdea8d66772115f98d9a58a61a69_1666692914.jpg" alt="">
+  </a>
+</div>
+
+
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/e2d33dcdd991ae450ef90a6a3510e1cebe1056bb_1684054184.jpg" alt="">
+  </a>
+</div>
+
+  <div class="brandImg">
+  <a href="">
+    <img src="/img/1313.png" alt="">
+  </a>
+</div>
+</div>
+</div>
+<hr>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="/styles/app.js"></script>
+</body>
+</html>
